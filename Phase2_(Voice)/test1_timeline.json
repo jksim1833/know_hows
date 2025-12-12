@@ -1,0 +1,351 @@
+{
+  "source_file": "test1.mp4",
+  "meta": {
+    "duration_seconds": 38,
+    "duration_label": "00:38",
+    "resolution": null,
+    "codec": null,
+    "file_size": 96013570,
+    "fps": null,
+    "video_overview": {
+      "title": "당구 큐대 제작 공정",
+      "primary_process": "목재 립쏘잉 (Rip Sawing)",
+      "summary": "긴 목재 판재를 테이블 쏘를 이용하여 폭을 좁은 규격으로 여러 개의 스트립으로 분할 재단하는 공정이다. 초기 긴 판재 재단 시 보조 인력이 투입되며, 이후 주 작업자가 펜스 조정 및 반복적인 재단 작업을 수행하고, 마지막으로 재단된 목재를 정리한다."
+    },
+    "process_breakdown": [
+      {
+        "stage_id": "S1",
+        "stage_name": "긴 판재 초기 재단",
+        "time_span": {
+          "start": "00:00",
+          "end": "00:07"
+        },
+        "objective": "긴 목재 판재의 한 면을 일정한 폭으로 재단하여 기준 면을 확보하고 첫 번째 규격 목재를 얻음.",
+        "key_actions": [
+          "두 작업자가 긴 목재 판재를 테이블 쏘에 올림",
+          "테이블 쏘의 펜스에 맞춰 판재를 밀어 넣어 재단",
+          "재단된 목재를 분리"
+        ],
+        "primary_resources": [
+          "작업자 (2명)",
+          "테이블 쏘",
+          "긴 목재 판재"
+        ],
+        "notes": "긴 판재의 안전한 지지를 위해 2인 1조로 작업이 시작됨."
+      },
+      {
+        "stage_id": "S2",
+        "stage_name": "테이블 쏘 펜스 조정",
+        "time_span": {
+          "start": "00:07",
+          "end": "00:15"
+        },
+        "objective": "다음 재단할 목재의 폭에 맞게 테이블 쏘의 펜스를 정밀하게 조정.",
+        "key_actions": [
+          "기존 가이드 제거",
+          "테이블 쏘 펜스 수동 조정",
+          "새로운 판재 준비"
+        ],
+        "primary_resources": [
+          "작업자",
+          "테이블 쏘"
+        ],
+        "notes": "재단 폭 변경을 위해 펜스 가이드를 직접 조작함."
+      },
+      {
+        "stage_id": "S3",
+        "stage_name": "연속적인 목재 스트립 재단",
+        "time_span": {
+          "start": "00:15",
+          "end": "00:28"
+        },
+        "objective": "준비된 목재 판재를 정해진 폭으로 여러 개의 얇은 스트립으로 분할 재단.",
+        "key_actions": [
+          "판재를 펜스에 대고 테이블 쏘로 밀어 넣어 재단",
+          "재단된 조각들을 반복적으로 재단하여 여러 개의 스트립을 만듦"
+        ],
+        "primary_resources": [
+          "작업자",
+          "테이블 쏘",
+          "목재 판재",
+          "안전 푸쉬 스틱"
+        ],
+        "notes": "재단 중 상당량의 톱밥이 발생하며 작업자 옷에 묻어남."
+      },
+      {
+        "stage_id": "S4",
+        "stage_name": "재단된 목재 스트립 정리 및 적재",
+        "time_span": {
+          "start": "00:28",
+          "end": "00:38"
+        },
+        "objective": "재단이 완료된 목재 스트립들을 수집하고 정리하여 다음 공정 준비.",
+        "key_actions": [
+          "작업자가 안전 장갑 착용",
+          "바닥에 쌓인 재단 목재 스트립을 수집",
+          "정리하여 한 곳에 쌓아둠"
+        ],
+        "primary_resources": [
+          "작업자",
+          "안전 장갑",
+          "재단된 목재 스트립"
+        ],
+        "notes": "수집 시점에 작업자가 안전경을 착용하여 안전에 유의하는 모습을 보임. 목재 스트립 끝부분에 녹색 마킹이 보임."
+      }
+    ],
+    "participants": [
+      {
+        "role": "Woodworking Operator",
+        "count": 1,
+        "visibility": "명확"
+      },
+      {
+        "role": "Assistant",
+        "count": 1,
+        "visibility": "부분"
+      }
+    ],
+    "environment": {
+      "work_area": "톱밥이 쌓인 콘크리트 바닥의 목공 작업장으로, 벽면에는 전원 제어판과 창문이 있고, 주변에 다양한 크기의 목재 및 폐목재가 쌓여 있음.",
+      "constraints": [
+        "초기 재단 시 긴 판재의 수동 운반 및 지지 필요",
+        "작업 중 톱밥 발생량이 많아 호흡기 및 안구 보호 필요",
+        "작업 초반 안전경 미착용 (후반에 착용)"
+      ],
+      "ambient_conditions": "자연 채광 및 실내 조명으로 밝은 조도, 테이블 쏘 작동 시 높은 소음 발생, 공기 중 톱밥 농도가 높음."
+    },
+    "observed_events": [
+      {
+        "timestamp": "00:00",
+        "event": "보조 작업자가 긴 목재 판재 로딩을 도움",
+        "impact": "긴 자재 운반의 효율성과 안전성을 향상시킴."
+      },
+      {
+        "timestamp": "00:29",
+        "event": "작업자가 안전 장갑을 착용",
+        "impact": "목재 취급 시 손 보호 및 그립력 향상."
+      },
+      {
+        "timestamp": "00:30",
+        "event": "작업자가 안전경을 착용",
+        "impact": "톱밥 및 파편으로부터 눈을 보호하여 안전성을 높임."
+      }
+    ]
+  },
+  "analyses": [
+    {
+      "segment_id": "OP01",
+      "time_range": {
+        "start": "00:00",
+        "end": "00:03",
+        "duration_seconds": 3
+      },
+      "process_stage_ref": "S1",
+      "operation": "Material Loading",
+      "work_element": "긴 판재 테이블 쏘에 로딩",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": ["Woodworking Operator","Assistant"],
+        "equipment": ["테이블 쏘"],
+        "materials": ["긴 목재 판재"]
+      },
+      "observed_posture": "허리 굽힘, 들어올리기, 위치시키기",
+      "description": "두 작업자가 협력하여 긴 목재 판재를 테이블 쏘 위에 올립니다. 보조 작업자가 판재의 한쪽 끝을 지지합니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP02",
+      "time_range": {
+        "start": "00:03",
+        "end": "00:07",
+        "duration_seconds": 4
+      },
+      "process_stage_ref": "S1",
+      "operation": "Rip Sawing",
+      "work_element": "긴 판재 초기 재단",
+      "motion_category": "VA",
+      "method_type": "기계작업",
+      "resources": {
+        "operators": [
+          "Woodworking Operator",
+          "Assistant"
+        ],
+        "equipment": [
+          "테이블 쏘"
+        ],
+        "materials": [
+          "긴 목재 판재"
+        ]
+      },
+      "observed_posture": "서서 판재 밀기, 재단된 부분 지지",
+      "description": "주 작업자가 판재를 테이블 쏘로 밀어 넣어 초기 재단을 수행하고, 보조 작업자는 재단된 긴 부분을 지지합니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP03",
+      "time_range": {
+        "start": "00:07",
+        "end": "00:15",
+        "duration_seconds": 8
+      },
+      "process_stage_ref": "S2",
+      "operation": "Setup Adjustment",
+      "work_element": "재단된 조각 제거 및 펜스 조정",
+      "motion_category": "NNVA",
+      "method_type": "수작업 (설정)",
+      "resources": {
+        "operators": [
+          "Woodworking Operator"
+        ],
+        "equipment": [
+          "테이블 쏘"
+        ],
+        "materials": [
+          "재단된 목재",
+          "목재 판재"
+        ]
+      },
+      "observed_posture": "허리 굽힘, 손으로 레버 조작, 지그 배치",
+      "description": "작업자가 재단된 목재 조각을 제거하고, 테이블 쏘 펜스에 고정된 기존 나무 가이드(지그)를 분리합니다. 다음 재단을 위해 펜스를 수동으로 조정한 후 새로운 지그를 설치하고 다음 판재를 준비합니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": "자동화된 펜스 조정 시스템 또는 빠른 교체형 지그 시스템 도입으로 설정 시간 단축",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP04",
+      "time_range": {
+        "start": "00:15",
+        "end": "00:28",
+        "duration_seconds": 13
+      },
+      "process_stage_ref": "S3",
+      "operation": "Rip Sawing",
+      "work_element": "목재 스트립 연속 재단",
+      "motion_category": "VA",
+      "method_type": "기계작업",
+      "resources": {
+        "operators": [
+          "Woodworking Operator"
+        ],
+        "equipment": [
+          "테이블 쏘"
+        ],
+        "materials": [
+          "목재 판재"
+        ]
+      },
+      "observed_posture": "서서 판재 밀기, 작업에 집중",
+      "description": "작업자가 목재 판재를 테이블 쏘로 반복적으로 밀어 넣어 여러 개의 좁은 스트립을 재단합니다. 작업 중 상당량의 톱밥이 발생하여 작업자 옷에 묻어납니다.",
+      "bottleneck_flag": false,
+      "issues": [
+        "높은 톱밥 발생 (호흡기 및 안구 보호 미흡)",
+        "작업자 옷에 톱밥이 많이 묻어남 (작업 환경 청결도 저하)"
+      ],
+      "improvement_hint": "보안경 및 방진 마스크 상시 착용 의무화, 강력한 집진 시스템 설치로 작업 환경 개선",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP05",
+      "time_range": {
+        "start": "00:28",
+        "end": "00:29",
+        "duration_seconds": 1
+      },
+      "process_stage_ref": "S4",
+      "operation": "Unloading",
+      "work_element": "재단된 스트립 내려놓기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "Woodworking Operator"
+        ],
+        "equipment": [],
+        "materials": [
+          "재단된 목재 스트립"
+        ]
+      },
+      "observed_posture": "서서 물건 내려놓기",
+      "description": "재단이 완료된 목재 스트립들을 바닥에 내려놓습니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP06",
+      "time_range": {
+        "start": "00:29",
+        "end": "00:30",
+        "duration_seconds": 1
+      },
+      "process_stage_ref": "S4",
+      "operation": "Safety Preparation",
+      "work_element": "안전 장갑 및 안전경 착용",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "Woodworking Operator"
+        ],
+        "equipment": [
+          "안전 장갑",
+          "안전경"
+        ],
+        "materials": []
+      },
+      "observed_posture": "서서 장갑 및 안경 착용",
+      "description": "작업자가 재단 작업이 끝난 후, 바닥의 목재를 수집하기 위해 안전 장갑과 안전경을 착용합니다.",
+      "bottleneck_flag": false,
+      "issues": [
+        "안전 장비 (장갑, 안전경)가 가장 위험한 재단 작업 완료 후에 착용됨 (안전 수칙 위반 가능성)"
+      ],
+      "improvement_hint": "모든 작업 시작 전 안전 장비 상시 착용 의무화 및 안전 교육 강화",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP07",
+      "time_range": {
+        "start": "00:30",
+        "end": "00:38",
+        "duration_seconds": 8
+      },
+      "process_stage_ref": "S4",
+      "operation": "Material Handling & Stacking",
+      "work_element": "재단된 스트립 수집 및 적재",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "Woodworking Operator"
+        ],
+        "equipment": [],
+        "materials": [
+          "재단된 목재 스트립"
+        ]
+      },
+      "observed_posture": "허리 굽힘, 쭈그려 앉기, 들어올리기, 쌓기",
+      "description": "작업자가 바닥에 쌓여 있는 재단된 목재 스트립들을 수집하여 한곳에 가지런히 쌓아 올립니다. 일부 스트립 끝부분에 녹색 마킹이 보입니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": "작업대 근처에 수집용 용기 배치 또는 자동 배출 시스템 고려하여 작업자의 허리 부하 감소",
+      "confidence": "High"
+    }
+  ],
+  "cycle_summary": {
+    "total_segments": 7,
+    "total_duration_seconds": 38,
+    "value_added_ratio": "44.74%",
+    "primary_bottlenecks": [],
+    "notable_downtimes": [],
+    "overall_notes": "본 당구 큐대 목재 립쏘잉 공정은 긴 판재의 초기 재단 및 연속적인 스트립 재단이 주요 가치 부가 활동입니다. 수동 펜스 조정 및 재단된 스트립의 수동 수집/적재에 많은 시간이 소요되어 비가치 활동의 비중이 높습니다. 특히 안전 장비(장갑, 안전경) 착용 시점이 재단 작업 완료 후인 점은 개선이 필요한 안전 리스크로 판단됩니다. 톱밥 발생량이 많아 집진 시스템 및 작업자 보호 장비의 강화가 필수적입니다."
+  }
+}

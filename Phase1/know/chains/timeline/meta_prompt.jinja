@@ -1,0 +1,53 @@
+You are analyzing the industrial process "{{ process_label }}" captured in the provided video.
+
+Extract comprehensive metadata that will be used to support an industrial engineering motion study workflow.
+
+Return exactly one valid JSON object that includes the following keys. If a value is unknown or cannot be observed, populate it with null. Do not add comments or any text outside the JSON.
+{
+  "duration_seconds": <integer>,                  // Total duration in seconds
+  "duration_label": "<mm:ss>",                    // Duration in mm:ss format (e.g., "03:05")
+  "video_overview": {
+    "title": "{{ process_label }}",
+    "primary_process": "<영상에서 수행되는 대표 공정>",
+    "summary": "<전체 흐름 핵심 요약>"
+  },
+  "process_breakdown": [
+    {
+      "stage_id": "<예: S1>",
+      "stage_name": "<공정 단계명>",
+      "time_span": {
+        "start": "<mm:ss>",
+        "end": "<mm:ss>"
+      },
+      "objective": "<단계 목적 또는 기대 결과>",
+      "key_actions": ["<핵심 행동 1>", "<핵심 행동 2>"],
+      "primary_resources": ["<인력/도구/장비>"],
+      "notes": "<특이사항 또는 리스크>" | null
+    }
+  ],
+  "participants": [
+    {
+      "role": "<작업자 역할>",
+      "count": <integer>,
+      "visibility": "<명확/부분/불명확>"
+    }
+  ],
+  "environment": {
+    "work_area": "<작업 공간 특성>" | null,
+    "constraints": ["<공간/안전/장비 제약>"],
+    "ambient_conditions": "<조도/소음 등 주변 환경>" | null
+  },
+  "observed_events": [
+    {
+      "timestamp": "<mm:ss>",
+      "event": "<특별 이벤트>",
+      "impact": "<공정에 미친 영향>" | null
+    }
+  ]
+}
+
+Strict requirements:
+- Calculate duration_seconds from the video and ensure duration_label matches mm:ss format.
+- Lists (`key_actions`, `primary_resources`, `constraints`) must be empty arrays when no items are observed.
+- All fields must be present exactly as specified, even when their value is null or an empty array.
+- The JSON must be syntactically valid and complete. No additional text, commentary, or markdown fences.

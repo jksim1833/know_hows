@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+google-generativeai
+python-dotenv
+numpy
+matplotlib

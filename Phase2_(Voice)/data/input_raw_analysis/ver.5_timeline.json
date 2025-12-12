@@ -1,0 +1,170 @@
+{
+  "source_file": "ver.5.mp4",
+  "meta": {
+    "duration_seconds": 27,
+    "duration_label": "00:27",
+    "resolution": null,
+    "codec": null,
+    "file_size": 403076627,
+    "fps": null,
+    "video_overview": {
+      "title": "기계 사상 (Machine Finishing)",
+      "primary_process": "신발 광택 및 표면 정리 (Shoe Polishing and Surface Finishing)",
+      "summary": "한 노인이 길가에서 회전하는 연마 기계를 사용하여 검은색 신발의 표면을 광택내고 정리하는 모습입니다."
+    },
+    "process_breakdown": [
+      {
+        "stage_id": "S1",
+        "stage_name": "신발 표면 광택 및 정리",
+        "time_span": {
+          "start": "00:00",
+          "end": "00:27"
+        },
+        "objective": "신발의 낡은 표면을 정리하고 광택을 내어 깨끗하고 새로운 상태로 만드는 것",
+        "key_actions": [
+          "회전하는 연마 휠에 신발의 밑창 측면을 대고 마찰시켜 표면 정리",
+          "신발의 다양한 각도와 곡면을 따라 꼼꼼하게 광택 작업 수행",
+          "작업 중간에 신발의 상태를 육안으로 확인"
+        ],
+        "primary_resources": [
+          "작업자 (고령 남성)",
+          "신발 광택/연마 기계 (전동 모터 및 휠)",
+          "검은색 신발",
+          "빨간색 플라스틱 의자"
+        ],
+        "notes": "작업자는 신발을 한 손으로 단단히 잡고 다른 손으로 지지하며 연마 휠에 정확하게 접촉시키고 있음."
+      }
+    ],
+    "participants": [
+      {
+        "role": "작업자",
+        "count": 1,
+        "visibility": "명확"
+      },
+      {
+        "role": "관찰자/손님",
+        "count": 1,
+        "visibility": "부분"
+      }
+    ],
+    "environment": {
+      "work_area": "야외 보도 (길가)",
+      "constraints": [
+        "개방된 공간으로 인한 외부 환경 요인 (소음, 먼지)",
+        "지나가는 차량 및 보행자로 인한 잠재적 방해",
+        "전력 공급이 필요한 기계 사용"
+      ],
+      "ambient_conditions": "주간의 밝은 조도, 차량 통행으로 인한 배경 소음"
+    },
+    "observed_events": [
+      {
+        "timestamp": "00:16",
+        "event": "작업자가 옆에 있는 사람과 대화",
+        "impact": "작업의 일시적인 중단 없이 대화를 하면서 작업 지속, 집중력에 약간의 영향 가능성"
+      }
+    ]
+  },
+  "analyses": [
+    {
+      "segment_id": "OP01",
+      "time_range": {
+        "start": "00:00",
+        "end": "00:15",
+        "duration_seconds": 15
+      },
+      "process_stage_ref": "S1",
+      "operation": "신발 표면 연마",
+      "work_element": "신발 밑창 측면 연마",
+      "motion_category": "VA",
+      "method_type": "기계작업",
+      "resources": {
+        "operators": [
+          "작업자"
+        ],
+        "equipment": [
+          "신발 광택/연마 기계"
+        ],
+        "materials": [
+          "검은색 신발"
+        ]
+      },
+      "observed_posture": "빨간색 의자에 앉아 상체를 약간 숙여 집중하여 작업",
+      "description": "작업자가 회전하는 연마 휠에 검은색 신발의 밑창 측면을 정밀하게 대고 마찰시켜 표면을 정리하고 있다. 신발을 양손으로 단단히 잡고 휠에 고정하고 있으며, 연마 시 발생하는 작은 먼지/입자가 관찰된다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP02",
+      "time_range": {
+        "start": "00:15",
+        "end": "00:22",
+        "duration_seconds": 7
+      },
+      "process_stage_ref": "S1",
+      "operation": "신발 상태 확인 및 소통",
+      "work_element": "신발 육안 확인 및 옆 사람과의 대화, 작업 준비",
+      "motion_category": "NVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "작업자",
+          "관찰자/손님"
+        ],
+        "equipment": [],
+        "materials": [
+          "검은색 신발"
+        ]
+      },
+      "observed_posture": "앉은 자세에서 상체를 약간 일으키고 신발을 들고 있음, 옆을 바라보며 대화",
+      "description": "작업자가 연마 휠에서 신발을 떼어내어 상태를 확인하고, 옆에 있는 사람과 잠시 대화를 나눈다. 이 과정에서 직접적인 연마 작업이 일시적으로 중단되며, 대화 후 다시 신발을 연마를 위해 준비한다.",
+      "bottleneck_flag": false,
+      "issues": [
+        "작업 중 대화로 인한 집중력 저하 및 작업 흐름 일시 중단"
+      ],
+      "improvement_hint": "작업 중 불필요한 대화를 최소화하여 집중력 유지 및 작업 효율성 증대",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP03",
+      "time_range": {
+        "start": "00:22",
+        "end": "00:27",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S1",
+      "operation": "신발 표면 연마",
+      "work_element": "신발 밑창 측면 연마",
+      "motion_category": "VA",
+      "method_type": "기계작업",
+      "resources": {
+        "operators": [
+          "작업자"
+        ],
+        "equipment": [
+          "신발 광택/연마 기계"
+        ],
+        "materials": [
+          "검은색 신발"
+        ]
+      },
+      "observed_posture": "빨간색 의자에 앉아 상체를 약간 숙여 집중하여 작업",
+      "description": "신발 위치 조정 후 다시 연마 휠에 신발 밑창 측면을 대고 광택 및 정리 작업을 이어간다. 이전과 동일하게 신중하게 작업하는 모습이다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    }
+  ],
+  "cycle_summary": {
+    "total_segments": 3,
+    "total_duration_seconds": 27,
+    "value_added_ratio": "74.07%",
+    "primary_bottlenecks": [],
+    "notable_downtimes": [
+      "OP02"
+    ],
+    "overall_notes": "신발 광택 및 표면 정리 작업은 주로 기계를 이용한 연마 작업으로 이루어지며, 작업자는 섬세하게 신발의 각 부분을 처리한다. 작업 중간에 이루어지는 신발 확인 및 외부 대화는 작업 흐름을 일시적으로 지연시키는 비가치 활동으로 관찰되었다. 이러한 비가치 활동을 최소화하면 작업 효율성을 더욱 높일 수 있을 것으로 판단된다."
+  }
+}

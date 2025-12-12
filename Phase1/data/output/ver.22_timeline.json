@@ -1,0 +1,294 @@
+{
+  "source_file": "ver.22.mp4",
+  "meta": {
+    "duration_seconds": 137,
+    "duration_label": "02:17",
+    "resolution": null,
+    "codec": null,
+    "file_size": 22814412,
+    "fps": null,
+    "video_overview": {
+      "title": "구두 밑창 및 반창 접착체 도포(Cementing Sole & Half Sole)",
+      "primary_process": "구두 밑창 및 반창 접착제 도포",
+      "summary": "숙련된 구두 수선공이 신발 밑창과 새 반창 조각의 표면을 긁고 청소한 뒤, 접착제를 꼼꼼하게 도포하여 건조시키고 붙이는 과정을 보여줍니다. 이는 전통적인 구두 수선 기술의 세심한 장인정신을 나타냅니다."
+    },
+    "process_breakdown": [
+      {
+        "stage_id": "S1",
+        "stage_name": "신발 밑창 스크래핑",
+        "time_span": {
+          "start": "00:00",
+          "end": "00:32"
+        },
+        "objective": "신발 밑창의 접착면을 거칠게 만들고 이물질을 제거하여 접착력 강화",
+        "key_actions": [
+          "금속 도구로 신발 밑창을 긁어 표면 정리"
+        ],
+        "primary_resources": [
+          "작업자",
+          "신발",
+          "스크래핑 도구 (칼)"
+        ],
+        "notes": "한 손에 장갑을 착용하고 작업."
+      },
+      {
+        "stage_id": "S2",
+        "stage_name": "반창 조각 스크래핑",
+        "time_span": {
+          "start": "00:32",
+          "end": "00:48"
+        },
+        "objective": "새 반창 조각의 접착면을 거칠게 만들고 이물질을 제거하여 접착력 강화",
+        "key_actions": [
+          "작업대 위에서 작은 반창 조각을 금속 도구로 긁어 표면 처리"
+        ],
+        "primary_resources": [
+          "작업자",
+          "스크래핑 도구 (칼)",
+          "반창 조각"
+        ],
+        "notes": "접착제를 양쪽에 바르는 이유에 대한 대화가 있음."
+      },
+      {
+        "stage_id": "S3",
+        "stage_name": "표면 이물질 제거",
+        "time_span": {
+          "start": "00:48",
+          "end": "01:16"
+        },
+        "objective": "접착제 도포 전 신발 밑창과 반창 조각에서 먼지 및 잔여물 제거",
+        "key_actions": [
+          "흰색 천으로 신발 밑창과 반창 조각의 표면을 닦음"
+        ],
+        "primary_resources": [
+          "작업자",
+          "신발",
+          "반창 조각",
+          "흰색 천"
+        ],
+        "notes": "작업 중 장갑을 조절함."
+      },
+      {
+        "stage_id": "S4",
+        "stage_name": "접착제 도포 및 건조 확인",
+        "time_span": {
+          "start": "01:16",
+          "end": "02:17"
+        },
+        "objective": "신발 밑창과 반창 조각에 접착제를 균일하게 도포하고 적절한 끈적임 상태가 될 때까지 건조",
+        "key_actions": [
+          "접착제 용기를 열고 도포 도구를 사용하여 접착제 도포",
+          "장갑 낀 손가락으로 접착제를 펴 바름",
+          "접착제의 끈적임을 확인하여 건조 상태 점검"
+        ],
+        "primary_resources": [
+          "작업자",
+          "신발",
+          "반창 조각",
+          "접착제 용기",
+          "도포 도구",
+          "장갑"
+        ],
+        "notes": "접착제가 적절히 마르고 끈적이는지 직접 만져서 확인하며 설명함."
+      }
+    ],
+    "participants": [
+      {
+        "role": "구두 수선공",
+        "count": 1,
+        "visibility": "명확"
+      }
+    ],
+    "environment": {
+      "work_area": "협소하고 작업 도구들이 놓인 작업대와 냉장고가 보이는 실내 작업 공간",
+      "constraints": [
+        "제한된 작업 공간",
+        "스크래핑 작업 시 발생할 수 있는 이물질 (먼지, 조각)"
+      ],
+      "ambient_conditions": "일반적인 실내 조명. 대화 소리 외 특이 소음 없음."
+    },
+    "observed_events": [
+      {
+        "timestamp": "00:32",
+        "event": "공정 관련 질문 및 답변",
+        "impact": "접착제 양면 도포의 필요성에 대한 이해 증진"
+      },
+      {
+        "timestamp": "01:57",
+        "event": "접착제 건조 상태(끈적임) 확인 및 설명",
+        "impact": "접착 공정의 중요한 품질 관리 단계 시연"
+      }
+    ]
+  },
+  "analyses": [
+    {
+      "segment_id": "OP01",
+      "time_range": {
+        "start": "00:00",
+        "end": "00:32",
+        "duration_seconds": 32
+      },
+      "process_stage_ref": "S1",
+      "operation": "신발 밑창 스크래핑",
+      "work_element": "금속 도구로 신발 밑창을 긁어 표면 정리",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "스크래핑 도구 (칼)"
+        ],
+        "materials": [
+          "신발"
+        ]
+      },
+      "observed_posture": "앉아서 상체를 숙여 작업",
+      "description": "구두 수선공이 장갑을 낀 손으로 신발을 잡고 다른 손으로는 칼을 이용해 낡은 밑창 표면을 긁어내고 있습니다. 이는 새 접착제가 잘 붙도록 표면을 거칠게 만드는 과정입니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": "자동 스크래핑 기계 도입으로 작업 시간 단축 및 균일한 표면 처리 가능",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP02",
+      "time_range": {
+        "start": "00:32",
+        "end": "00:48",
+        "duration_seconds": 16
+      },
+      "process_stage_ref": "S2",
+      "operation": "새 반창 조각 스크래핑",
+      "work_element": "금속 도구로 새 반창 조각 표면 정리",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "스크래핑 도구 (칼)"
+        ],
+        "materials": [
+          "반창 조각"
+        ]
+      },
+      "observed_posture": "앉아서 상체를 숙여 작업",
+      "description": "구두 수선공이 새 반창 조각을 잡고 칼로 표면을 긁어 접착력을 높이는 작업을 진행합니다. 이 과정에서 접착제 양면 도포의 필요성에 대한 대화가 오갑니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": "표면 처리 자동화로 균일성 및 작업 효율 증대",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP03",
+      "time_range": {
+        "start": "00:48",
+        "end": "01:16",
+        "duration_seconds": 28
+      },
+      "process_stage_ref": "S3",
+      "operation": "표면 이물질 제거",
+      "work_element": "천으로 신발 밑창 및 반창 조각 닦기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "신발",
+          "반창 조각",
+          "흰색 천"
+        ]
+      },
+      "observed_posture": "앉아서 상체를 숙여 작업",
+      "description": "스크래핑 후 발생한 먼지나 이물질을 제거하기 위해 흰색 천으로 신발 밑창과 새 반창 조각의 표면을 꼼꼼히 닦아냅니다. 작업 중 장갑을 조절하는 모습도 보입니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": "압축 공기 등을 이용한 효율적인 먼지 제거 시스템 고려",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP04",
+      "time_range": {
+        "start": "01:16",
+        "end": "01:45",
+        "duration_seconds": 29
+      },
+      "process_stage_ref": "S4",
+      "operation": "접착제 도포",
+      "work_element": "신발 밑창 및 반창 조각에 접착제 바르기",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "접착제 도포 도구 (붓 또는 주걱)"
+        ],
+        "materials": [
+          "신발",
+          "반창 조각",
+          "접착제"
+        ]
+      },
+      "observed_posture": "앉아서 집중하여 작업",
+      "description": "접착제 용기를 열고 도포 도구를 사용하여 신발 밑창에 접착제를 바른 후, 장갑 낀 손가락으로 고르게 펴 바릅니다. 이어서 새 반창 조각에도 동일하게 접착제를 도포합니다.",
+      "bottleneck_flag": false,
+      "issues": [
+        "접착제 도포 시 작업자의 숙련도에 따라 균일성에 차이가 발생할 수 있음"
+      ],
+      "improvement_hint": "정량 자동 도포 시스템 또는 균일 도포를 돕는 도구 활용",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP05",
+      "time_range": {
+        "start": "01:45",
+        "end": "02:17",
+        "duration_seconds": 32
+      },
+      "process_stage_ref": "S4",
+      "operation": "접착제 건조 상태 확인",
+      "work_element": "접착제의 끈적임 상태 직접 확인",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "신발",
+          "반창 조각",
+          "접착제"
+        ]
+      },
+      "observed_posture": "앉아서 신발을 들고 손으로 확인",
+      "description": "도포된 접착제가 충분히 건조되어 적절한 끈적임을 보이는지 장갑 낀 손가락으로 직접 만져 확인합니다. 접착제의 끈적임이 접착 성공 여부에 중요한 요소임을 설명합니다.",
+      "bottleneck_flag": true,
+      "issues": [
+        "건조 시간 대기로 인한 생산성 저하",
+        "작업자의 주관적인 판단에 의존"
+      ],
+      "improvement_hint": "적외선 건조기 도입으로 건조 시간 단축 및 표준화된 건조 상태 유지, 온도/습도 센서를 이용한 건조 환경 제어",
+      "confidence": "High"
+    }
+  ],
+  "cycle_summary": {
+    "total_segments": 5,
+    "total_duration_seconds": 137,
+    "value_added_ratio": "56.2%",
+    "primary_bottlenecks": [
+      "OP05"
+    ],
+    "notable_downtimes": [
+      "OP05"
+    ],
+    "overall_notes": "신발 밑창 및 반창 접착 공정의 효율을 높이기 위해 접착제 건조 단계에서의 대기 시간 단축이 중요합니다. 스크래핑 및 접착제 도포 작업은 숙련된 수작업으로 진행되며, 자동화 도입 시 품질 균일성 및 생산성 향상을 기대할 수 있습니다."
+  }
+}

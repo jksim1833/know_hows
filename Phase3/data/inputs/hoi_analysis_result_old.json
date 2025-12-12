@@ -1,0 +1,47 @@
+{
+  "task_name": "스테인리스 난간 프레임 용접 작업",
+  "steps": [
+    {
+      "step_id": 1,
+      "time_range": [
+        0.0,
+        20.0
+      ],
+      "phase": "용접 준비 및 부품 정렬",
+      "description": "작업 초기(0초)에는 다섯 손가락 전체를 사용하여 부품을 견고하게 잡고 위치를 잡은 뒤, 곧바로 검지 손가락 끝만을 접촉하는 형태(1~3초)로 전환하여 세밀한 부품 정렬 상태를 확인합니다. 이후 4초경 다시 손 전체로 파지하여 위치를 재조정한 후, 5초부터 13초 구간에서는 주로 검지 하나만을 이용하여 도구를 좌우 및 상하로 부드럽게 움직이거나 정지(11~12초)하며 용접 포인트를 육안으로 점검합니다. 단계 후반부(14~20초)에는 손을 잠시 떼었다가 검지와 엄지, 혹은 중지까지 포함한 정밀한 파지(Pinch/Tripod)로 변경하여 최종적인 미세 조정을 수행하며 준비를 마칩니다.",
+      "hand": "left",
+      "grip_type": "Index Finger Pointing -> Precision Pinch",
+      "contact_fingers": [
+        "INDEX_FINGER_TIP",
+        "MIDDLE_FINGER_TIP",
+        "PINKY_TIP",
+        "RING_FINGER_TIP",
+        "THUMB_TIP"
+      ],
+      "contact_zone_on_tool": "Frame Surface / Joint Area",
+      "tool_orientation": "Variable",
+      "tool_motion": "Complex (Right -> Left/Down -> Static -> Adjusting)"
+    },
+    {
+      "step_id": 2,
+      "time_range": [
+        21.0,
+        40.0
+      ],
+      "phase": "난간 구성품 용접",
+      "description": "본격적인 용접이 시작되면서(21~33초) 작업자는 주로 검지와 중지, 또는 검지 단독으로 토치를 가볍게 지지하며 우측 및 하방으로 이동해 난간의 가로대를 따라 용접 작업을 수행합니다. 이 과정에서 24초경 엄지를 포함해 그립을 보강하거나 33초경 손을 잠시 떼는 등 유동적인 움직임을 보입니다. 작업 후반부(35초 이후)에는 검지와 중지를 이용한 가이딩과 다섯 손가락 전체를 사용하는 견고한 그립(37, 39초)을 번갈아 사용하며 도구의 위치를 크게 변경하고, 마지막(40초)에는 검지와 엄지만을 사용하는 핀치 그립으로 정지하여 작업을 마무리합니다.",
+      "hand": "left",
+      "grip_type": "Precision Grip (2-Finger) & Dynamic Full Grip",
+      "contact_fingers": [
+        "INDEX_FINGER_TIP",
+        "MIDDLE_FINGER_TIP",
+        "THUMB_TIP",
+        "PINKY_TIP",
+        "RING_FINGER_TIP"
+      ],
+      "contact_zone_on_tool": "Welding Torch Handle",
+      "tool_orientation": "Forward along rail",
+      "tool_motion": "Following Path (Right/Down) -> Repositioning"
+    }
+  ]
+}

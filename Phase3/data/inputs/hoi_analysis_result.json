@@ -1,0 +1,71 @@
+{
+  "task_name": "Shoe Surface Polishing (신발 표면 연마 작업)",
+  "steps": [
+    {
+      "step_id": 1,
+      "time_range": [
+        0.0,
+        14.0
+      ],
+      "phase": "신발 표면 연마",
+      "description": "작업 시작 시점(0초)에는 별다른 손동작이 없다가, 1초에서 2초 구간에 걸쳐 오른손의 엄지, 검지, 중지, 약지, 소지를 모두 사용하여 신발을 단단히 움켜잡는(Power Grip) 모습이 포착됩니다. 이후 3초부터 14초까지는 구체적인 손가락 접촉 정보는 소실되었으나, 오른손이 주도적으로 신발을 지탱하며 연마 휠에 밀착시킵니다. 이 과정에서 신발은 우하단(right_and_down)에서 좌상단(left_and_up) 등으로 지속적으로 방향을 바꾸며 휠과의 마찰 면적을 조절하는 정밀한 연마 동작을 수행합니다.",
+      "hand": "Right",
+      "grip_type": "Power Grip",
+      "contact_fingers": [
+        "THUMB_TIP",
+        "INDEX_FINGER_TIP",
+        "MIDDLE_FINGER_TIP",
+        "RING_FINGER_TIP",
+        "PINKY_TIP"
+      ],
+      "contact_zone_on_tool": "Shoe Sole Side",
+      "tool_orientation": "Variable (Against Wheel)",
+      "tool_motion": "Multi-directional buffering (Up/Down/Left/Right)"
+    },
+    {
+      "step_id": 2,
+      "time_range": [
+        15.0,
+        21.0
+      ],
+      "phase": "신발 상태 확인 및 소통",
+      "description": "연마 작업을 잠시 중단하고 결과물을 확인하는 단계입니다. 15초부터 21초까지 오른손으로 신발을 파지한 상태를 유지하며, 연마 휠에서 신발을 떼어내어 주로 왼쪽과 아래쪽으로 이동시킵니다. 19초 이후에는 오른쪽으로 위치를 옮기는 등, 작업자가 신발의 표면 상태를 시각적으로 검사하거나 동료와 대화하기 위해 신발을 들고 대기하는 일련의 핸들링 동작이 이어집니다.",
+      "hand": "Right",
+      "grip_type": "Holding",
+      "contact_fingers": [],
+      "contact_zone_on_tool": "Shoe Body",
+      "tool_orientation": "Away from Wheel",
+      "tool_motion": "Inspection handling (Left/Right shifts)"
+    },
+    {
+      "step_id": 3,
+      "time_range": [
+        22.0,
+        26.0
+      ],
+      "phase": "신발 표면 연마",
+      "description": "검사를 마친 후 다시 연마 작업을 재개합니다. 22초에는 오른손으로 위치를 잡는 듯했으나, 23초부터 26초까지는 왼손이 주도적으로(Active Hand: Left) 신발을 제어하는 변화가 나타납니다. 왼손으로 신발을 지지하며 주로 좌측 상하 방향(left_and_up/down)으로 반복적인 움직임을 주어, 이전 단계에서 다루지 않았거나 추가 광택이 필요한 부위를 집중적으로 마감합니다.",
+      "hand": "Left",
+      "grip_type": "Support Grip",
+      "contact_fingers": [],
+      "contact_zone_on_tool": "Shoe Sole Side",
+      "tool_orientation": "Against Wheel",
+      "tool_motion": "Vertical Polishing (Left & Up/Down)"
+    },
+    {
+      "step_id": 0,
+      "time_range": [
+        27.0,
+        37.0
+      ],
+      "phase": "Unknown (Post-processing)",
+      "description": "주요 연마 공정이 끝난 후의 마무리 또는 비정형 구간입니다. 27초부터 37초까지 왼손과 오른손이 빈번하게 교차하며(Left↔Right) 신발을 다룹니다. 움직임 또한 오른쪽 위(right_and_up)나 왼쪽 등 불규칙하게 나타나는 것으로 보아, 다음 공정으로 넘기기 위해 신발을 정리하거나 작업대 위에서 위치를 이동시키는 단순 핸들링 동작으로 분석됩니다.",
+      "hand": "Both (Alternating)",
+      "grip_type": "General Handling",
+      "contact_fingers": [],
+      "contact_zone_on_tool": "Undefined",
+      "tool_orientation": "Random",
+      "tool_motion": "Mixed manipulation"
+    }
+  ]
+}

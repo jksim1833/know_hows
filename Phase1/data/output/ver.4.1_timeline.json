@@ -1,0 +1,323 @@
+{
+  "source_file": "ver.4.1.mp4",
+  "meta": {
+    "duration_seconds": 82,
+    "duration_label": "01:22",
+    "resolution": null,
+    "codec": null,
+    "file_size": 15748172,
+    "fps": null,
+    "video_overview": {
+      "title": "정밀 재단 및 보강 접착(Precision Trimming & Reinforcement Bonding)",
+      "primary_process": "신발 밑창 보강",
+      "summary": "신발 밑창을 정밀하게 재단하고 보강 접착하는 과정. 숙련된 작업자가 두 가지 종류의 접착제(일반 접착제 및 순간 접착제)를 사용하여 밑창을 견고하게 부착하며, 건조를 위해 열풍기를 사용하고 접착제 사용법에 대한 설명을 제공한다."
+    },
+    "process_breakdown": [
+      {
+        "stage_id": "S1",
+        "stage_name": "밑창 표면 정리 및 준비",
+        "time_span": {
+          "start": "00:01",
+          "end": "00:07"
+        },
+        "objective": "새로운 밑창을 부착하기 전 기존 밑창 또는 보강할 부분의 표면을 깨끗하게 정리하고 접착 준비를 한다.",
+        "key_actions": [
+          "신발 밑창을 살펴보며 정리할 부분을 확인",
+          "나무 블록으로 밑창 표면을 문질러 정리"
+        ],
+        "primary_resources": [
+          "작업화",
+          "나무 블록"
+        ],
+        "notes": null
+      },
+      {
+        "stage_id": "S2",
+        "stage_name": "기본 접착제 도포 및 건조 촉진",
+        "time_span": {
+          "start": "00:07",
+          "end": "00:23"
+        },
+        "objective": "밑창에 기본 접착제를 고르게 도포하고 열을 가하여 접착제가 빠르게 굳도록 촉진한다.",
+        "key_actions": [
+          "접착제 용기에서 접착제를 덜어 밑창에 도포",
+          "도포된 접착제를 고르게 펴 바름",
+          "열풍기를 사용하여 접착제 건조 가속화"
+        ],
+        "primary_resources": [
+          "작업화",
+          "접착제 (캔)",
+          "접착제 도포 도구",
+          "열풍기"
+        ],
+        "notes": "작업자는 접착제가 충분히 묻지 않거나 덜 굳으면 제대로 붙지 않을 수 있다고 언급."
+      },
+      {
+        "stage_id": "S3",
+        "stage_name": "순간 접착제 보강 접착",
+        "time_span": {
+          "start": "00:30",
+          "end": "00:59"
+        },
+        "objective": "기본 접착제가 덜 굳었거나 추가적인 강력한 접착이 필요한 부위에 순간 접착제를 사용하여 보강한다.",
+        "key_actions": [
+          "순간 접착제 튜브를 개봉",
+          "밑창의 특정 부위에 순간 접착제 도포"
+        ],
+        "primary_resources": [
+          "작업화",
+          "순간 접착제 (튜브)"
+        ],
+        "notes": "기존 접착제가 덜 굳어서 순간 접착제를 사용하는 것이라고 설명. 순간 접착제는 소량만 사용해야 잘 붙는다고 언급."
+      },
+      {
+        "stage_id": "S4",
+        "stage_name": "최종 마감 및 정리",
+        "time_span": {
+          "start": "00:59",
+          "end": "01:22"
+        },
+        "objective": "접착 작업 후 남은 여분의 접착제를 닦아내고 깔끔하게 마무리한다.",
+        "key_actions": [
+          "깨끗한 천으로 신발 밑창 주변을 닦아냄"
+        ],
+        "primary_resources": [
+          "작업화",
+          "천"
+        ],
+        "notes": "순간 접착제는 많이 바르면 잘 안 붙는다고 다시 한번 강조."
+      }
+    ],
+    "participants": [
+      {
+        "role": "구두 수선공",
+        "count": 1,
+        "visibility": "명확"
+      },
+      {
+        "role": "관찰자/도움 인력",
+        "count": 1,
+        "visibility": "부분"
+      }
+    ],
+    "environment": {
+      "work_area": "좁고 정돈되지 않은 실내 구두 수선 작업 공간",
+      "constraints": [
+        "제한된 작업 공간",
+        "다양한 도구와 재료가 밀집"
+      ],
+      "ambient_conditions": "실내 조명 (정확한 조도 및 소음 수준은 불명확)"
+    },
+    "observed_events": [
+      {
+        "timestamp": "00:20",
+        "event": "작업자가 접착제 양 부족 언급",
+        "impact": "이후 순간 접착제 사용 결정에 영향"
+      },
+      {
+        "timestamp": "00:29",
+        "event": "순간 접착제 사용에 대한 설명",
+        "impact": "접착제 선택 및 적용 기술에 대한 이해 증진"
+      },
+      {
+        "timestamp": "01:15",
+        "event": "순간 접착제 과다 사용의 문제점 언급",
+        "impact": "접착제 최적 사용법에 대한 정보 제공"
+      }
+    ]
+  },
+  "analyses": [
+    {
+      "segment_id": "OP00",
+      "time_range": {
+        "start": "00:00",
+        "end": "00:01",
+        "duration_seconds": 1
+      },
+      "process_stage_ref": null,
+      "operation": "비디오 시작",
+      "work_element": "화면 전환 대기",
+      "motion_category": "NNVA",
+      "method_type": "대기",
+      "resources": {
+        "operators": [],
+        "equipment": [],
+        "materials": []
+      },
+      "observed_posture": null,
+      "description": "영상이 시작되고 작업 과정이 나타나기 전의 검은 화면 구간이다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP01",
+      "time_range": {
+        "start": "00:01",
+        "end": "00:07",
+        "duration_seconds": 6
+      },
+      "process_stage_ref": "S1",
+      "operation": "밑창 표면 정리",
+      "work_element": "나무 블록으로 밑창 문지르기",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "작업화",
+          "나무 블록"
+        ]
+      },
+      "observed_posture": "앉아서 상체를 숙여 신발을 들고 작업",
+      "description": "작업자가 나무 블록을 사용하여 신발 밑창 표면을 문질러 정리한다. 이는 새로운 밑창 부착을 위한 표면 준비 과정이다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP02",
+      "time_range": {
+        "start": "00:07",
+        "end": "00:23",
+        "duration_seconds": 16
+      },
+      "process_stage_ref": "S2",
+      "operation": "기본 접착제 도포 및 건조",
+      "work_element": "접착제 도포 및 펴 바르기",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공",
+          "관찰자/도움 인력"
+        ],
+        "equipment": [
+          "접착제 도포 도구",
+          "열풍기"
+        ],
+        "materials": [
+          "작업화",
+          "접착제 (캔)"
+        ]
+      },
+      "observed_posture": "앉아서 신발을 들고 접착제 도포 및 정돈",
+      "description": "작업자가 캔 형태의 기본 접착제를 밑창에 도포하고 도구를 이용해 고르게 펴 바른다. 작업자는 이 과정에서 접착제가 충분히 묻지 않거나 덜 굳으면 문제가 발생할 수 있다고 언급한다. 열풍기는 작업 공간 내에 위치하지만 해당 구간에서 접착제 건조를 위해 직접적으로 사용되는 모습은 관찰되지 않는다. 관찰자가 작업 과정을 지켜본다.",
+      "bottleneck_flag": true,
+      "issues": [
+        "기본 접착제 도포량 부족 또는 건조 불충분 (작업자 언급)"
+      ],
+      "improvement_hint": "접착제 도포량 표준화 및 열풍기를 활용한 건조 과정 최적화로 초기 접착 품질 향상",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP03",
+      "time_range": {
+        "start": "00:23",
+        "end": "00:30",
+        "duration_seconds": 7
+      },
+      "process_stage_ref": "S2",
+      "operation": "보강 접착 준비 및 판단",
+      "work_element": "작업물 확인 및 순간 접착제 꺼내기",
+      "motion_category": "NNVA",
+      "method_type": "수작업, 대기",
+      "resources": {
+        "operators": [
+          "구두 수선공",
+          "관찰자/도움 인력"
+        ],
+        "equipment": [],
+        "materials": [
+          "작업화",
+          "순간 접착제 (튜브)"
+        ]
+      },
+      "observed_posture": "신발의 접착 상태를 확인하기 위해 자세를 고치고 순간 접착제를 찾는 동작",
+      "description": "작업자가 신발 밑창의 기본 접착 상태를 확인하고, 이전 접착 작업이 미흡하여 밑창이 '덜 굳어 뜬다'고 판단한다. 이에 따라 순간 접착제를 사용하기 위해 튜브를 꺼내는 과정이다. 관찰자는 이때 순간 접착제 사용 시기에 대해 질문한다.",
+      "bottleneck_flag": true,
+      "issues": [
+        "초기 접착 불량으로 인한 추가 판단 및 공정 지연"
+      ],
+      "improvement_hint": "초기 접착 공정의 품질 관리 및 작업 표준 강화, 재작업 감소",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP04",
+      "time_range": {
+        "start": "00:30",
+        "end": "00:59",
+        "duration_seconds": 29
+      },
+      "process_stage_ref": "S3",
+      "operation": "순간 접착제 보강 도포",
+      "work_element": "순간 접착제 도포",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공",
+          "관찰자/도움 인력"
+        ],
+        "equipment": [],
+        "materials": [
+          "작업화",
+          "순간 접착제 (튜브)"
+        ]
+      },
+      "observed_posture": "앉아서 신발을 들고 밑창에 순간 접착제를 정밀하게 도포",
+      "description": "작업자가 기본 접착제가 덜 굳어 불안정한 부위에 순간 접착제를 사용하여 보강한다. 작업자는 순간 접착제는 소량만 사용해야 잘 붙는다고 설명하며, 많이 바르면 오히려 잘 붙지 않는다고 언급한다. 관찰자도 이 과정을 지켜보며 질문한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": "순간 접착제 도포를 위한 정확한 위치 및 적정량 가이드라인 마련",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP05",
+      "time_range": {
+        "start": "00:59",
+        "end": "01:22",
+        "duration_seconds": 23
+      },
+      "process_stage_ref": "S4",
+      "operation": "신발 최종 마감 및 정리",
+      "work_element": "여분 접착제 닦아내기 및 광내기",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "작업화",
+          "천"
+        ]
+      },
+      "observed_posture": "신발을 들고 천으로 밑창 주변을 닦고 정리하는 동작",
+      "description": "모든 접착 작업이 완료된 후, 작업자는 깨끗한 천을 사용하여 신발 밑창 주변에 남아있는 여분의 접착제를 닦아내고 깔끔하게 마무리한다. 이 과정에서 작업자는 순간 접착제를 너무 많이 사용하면 접착력이 떨어진다고 다시 한번 강조한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    }
+  ],
+  "cycle_summary": {
+    "total_segments": 6,
+    "total_duration_seconds": 82,
+    "value_added_ratio": "90.24%",
+    "primary_bottlenecks": [
+      "OP02",
+      "OP03"
+    ],
+    "notable_downtimes": [
+      "OP03"
+    ],
+    "overall_notes": "신발 밑창 보강 작업은 대부분 수작업으로 진행되며, 숙련된 작업자의 기술이 중요한 비중을 차지한다. 초기 접착 단계에서의 접착제 도포량 부족 또는 건조 불충분으로 인해 순간 접착제를 추가로 사용하는 재작업이 발생하였다. 이는 전체 공정 시간과 자원 사용에 영향을 미칠 수 있는 병목 지점이다. 초기 접착 공정의 표준화 및 품질 관리를 강화하여 재작업을 줄이고, 접착제 사용에 대한 정확한 가이드라인을 제공한다면 전체 생산성을 더욱 향상시킬 수 있을 것이다."
+  }
+}

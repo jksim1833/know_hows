@@ -1,0 +1,63 @@
+{
+  "task_name": "구두 밑창 수동 연마 작업 (Shoe Sole Manual Polishing)",
+  "steps": [
+    {
+      "step_id": 1,
+      "time_range": [
+        0.0,
+        9.0
+      ],
+      "phase": "구두 밑창 수동 연마",
+      "description": "작업 초기(0초)에는 왼손 약지(RING_FINGER)를 도구에 접촉하여 미세한 균형을 잡으며 연마를 시작합니다. 이후 3~4초 구간에서는 검지(INDEX)와 중지(MIDDLE)를 도구 표면에 집중적으로 밀착시켜, 특정 부위에 강한 압력을 가하는 정밀한 파지(Precision Grip) 형태로 전환합니다. 5초 이후부터는 특정 손가락의 개별 접촉보다는 손 전체의 파지력을 조절하며 상하좌우(Right/Left/Down)로 활발한 문지르기 동작을 수행하고, 7초 이후 손을 잠시 떼며 한 사이클을 마무리합니다.",
+      "hand": "Left",
+      "grip_type": "Precision to Dynamic Grip",
+      "contact_fingers": [
+        "RING_FINGER_TIP",
+        "INDEX_FINGER_TIP",
+        "MIDDLE_FINGER_TIP"
+      ],
+      "contact_zone_on_tool": "Handle or Top Surface",
+      "tool_orientation": "Variable",
+      "tool_motion": "Multi-directional Rubbing (Left/Right/Up/Down)"
+    },
+    {
+      "step_id": 2,
+      "time_range": [
+        10.0,
+        12.0
+      ],
+      "phase": "연마 상태 확인 및 구두 재고정",
+      "description": "연마 작업을 멈추고 구두의 상태를 확인하는 짧은 전환 단계입니다. 10초 시점에서는 여전히 왼손 검지와 중지를 이용해 도구 혹은 구두를 제어하고 있으나, 곧이어 11초에 오른손이 개입하여 대상의 위치를 잡거나 지지합니다. 12초에는 양손 모두 접촉을 해제(None)하며, 도구를 들어 올리거나 내려놓는 상하(Down/Up) 움직임을 통해 다음 작업을 위한 재고정 동작을 완료합니다.",
+      "hand": "Left -> Right",
+      "grip_type": "Pinch / Transition",
+      "contact_fingers": [
+        "INDEX_FINGER_TIP",
+        "MIDDLE_FINGER_TIP"
+      ],
+      "contact_zone_on_tool": "Side or Edge",
+      "tool_orientation": "Neutral",
+      "tool_motion": "Re-positioning (Down/Up)"
+    },
+    {
+      "step_id": 0,
+      "time_range": [
+        13.0,
+        118.0
+      ],
+      "phase": "Unknown (지속적 연마 작업)",
+      "description": "약 100초간 이어지는 장시간의 연속 작업 구간입니다. 15초, 33~34초, 그리고 특히 39~47초 구간에서 왼손의 다섯 손가락(엄지, 검지, 중지, 약지, 소지) 모두가 도구에 접촉하는 'Power Grip' 형태가 반복적으로 관찰됩니다. 이는 도구를 손바닥 전체로 감싸 쥐고 강한 힘으로 광범위한 면적을 문지르고 있음을 시사합니다. 중간중간 오른손이 보조적으로 사용되거나(19초, 52초), 엄지만을 이용해 도구의 각도를 미세 조정(51초, 68초, 89초)하는 모습도 보입니다. 전체적으로 상하좌우의 불규칙하지만 리듬감 있는 움직임이 지속됩니다.",
+      "hand": "Left (Dominant), Right (Auxiliary)",
+      "grip_type": "Power Grip (Full Hand)",
+      "contact_fingers": [
+        "INDEX_FINGER_TIP",
+        "MIDDLE_FINGER_TIP",
+        "RING_FINGER_TIP",
+        "PINKY_TIP",
+        "THUMB_TIP"
+      ],
+      "contact_zone_on_tool": "Full Handle Grip",
+      "tool_orientation": "Dynamic",
+      "tool_motion": "Continuous Scrubbing & Polishing"
+    }
+  ]
+}

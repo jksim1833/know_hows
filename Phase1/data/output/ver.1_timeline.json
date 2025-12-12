@@ -1,0 +1,124 @@
+{
+  "source_file": "ver.1.mp4",
+  "meta": {
+    "duration_seconds": 13,
+    "duration_label": "00:13",
+    "resolution": null,
+    "codec": null,
+    "file_size": 215576223,
+    "fps": null,
+    "video_overview": {
+      "title": "구두 밑창 연마 (Sole Grinding)",
+      "primary_process": "구두 밑창 연마 (Sole Grinding)",
+      "summary": "한 노년 남성이 수동 연마 도구를 사용하여 구두 밑창을 연마하여 표면을 준비하는 과정입니다. 이는 수선 또는 개조를 위한 준비 작업으로 보입니다."
+    },
+    "process_breakdown": [
+      {
+        "stage_id": "S1",
+        "stage_name": "구두 밑창 수동 연마",
+        "time_span": {
+          "start": "00:00",
+          "end": "00:13"
+        },
+        "objective": "구두 밑창 표면을 거칠게 만들거나 평탄하게 하여 다음 작업(예: 접착 또는 새로운 밑창 부착)을 위한 최적의 상태로 준비합니다.",
+        "key_actions": [
+          "구두를 작업대에 고정",
+          "연마 도구(사포)를 사용하여 밑창 표면을 수동으로 문지름",
+          "연마 상태 확인"
+        ],
+        "primary_resources": [
+          "작업자",
+          "구두",
+          "수동 연마 도구 (사포)",
+          "구두 고정용 작업대/지지대"
+        ],
+        "notes": "숙련된 수작업으로 밑창의 특정 부분(중앙부)을 정밀하게 연마하고 있습니다."
+      }
+    ],
+    "participants": [
+      {
+        "role": "구두 수선공",
+        "count": 1,
+        "visibility": "명확"
+      }
+    ],
+    "environment": {
+      "work_area": "비좁고 다소 정돈되지 않은 작업 공간 또는 수선 가판대",
+      "constraints": [
+        "제한된 작업 공간",
+        "수동 공구 사용"
+      ],
+      "ambient_conditions": "실내 환경, 보통 수준의 조명, 연마 작업으로 인한 소음 발생"
+    },
+    "observed_events": []
+  },
+  "analyses": [
+    {
+      "segment_id": "OP01",
+      "time_range": {
+        "start": "00:00",
+        "end": "00:10",
+        "duration_seconds": 10
+      },
+      "process_stage_ref": "S1",
+      "operation": "구두 밑창 수동 연마",
+      "work_element": "사포를 사용하여 밑창 표면 문지르기",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "수동 연마 도구 (사포)",
+          "구두 고정용 작업대/지지대"
+        ],
+        "materials": [
+          "구두 (밑창)"
+        ]
+      },
+      "observed_posture": "앉아서 상체를 숙여 집중하여 작업",
+      "description": "작업자가 앉은 자세에서 구두를 지지대에 고정하고, 사포가 부착된 나무 블록을 사용하여 구두 밑창의 특정 부분(중앙부)을 수동으로 문질러 연마하고 있습니다. 일정한 속도와 압력으로 반복적인 연마 동작을 수행하여 표면을 준비합니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP02",
+      "time_range": {
+        "start": "00:10",
+        "end": "00:13",
+        "duration_seconds": 3
+      },
+      "process_stage_ref": "S1",
+      "operation": "연마 상태 확인 및 구두 재고정",
+      "work_element": "구두 들어 올려 밑창 확인 후 재고정",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "구두 (밑창)"
+        ]
+      },
+      "observed_posture": "구두를 들어 올려 시각적으로 확인",
+      "description": "작업자가 연마 중이던 구두를 지지대에서 들어 올려 밑창의 연마 상태를 시각적으로 확인합니다. 이후 구두를 다시 지지대에 내려놓아 다음 연마 작업을 위한 자세를 재조정하는 모습입니다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    }
+  ],
+  "cycle_summary": {
+    "total_segments": 2,
+    "total_duration_seconds": 13,
+    "value_added_ratio": "76.92%",
+    "primary_bottlenecks": [],
+    "notable_downtimes": [],
+    "overall_notes": "본 영상은 구두 밑창 수동 연마 과정의 일부분을 담고 있습니다. 작업자는 숙련된 손놀림으로 밑창을 정밀하게 연마하며, 중간에 발생하는 짧은 구두 확인 및 재고정은 수동 작업의 품질 관리를 위한 필수적인 비가치 동작으로 판단됩니다. 비좁은 작업 공간에서 효율적인 자세를 유지하고 있습니다."
+  }
+}

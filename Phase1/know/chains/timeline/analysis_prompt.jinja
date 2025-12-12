@@ -1,0 +1,55 @@
+You are analyzing the industrial process "{{ process_label }}" captured in the provided video.
+
+Use the metadata below, generated from the previous step, as primary context. Rely on it before making visual inferences.
+```
+{{ meta_context }}
+```
+
+Perform an industrial engineering motion study that covers both process-level analysis and elemental work observations. Segment the entire timeline from 00:00 to {{ duration_label }} with continuous, non-overlapping intervals.
+
+Return exactly one valid JSON object that follows this schema:
+{
+  "segments": [
+    {
+      "segment_id": "<예: OP01>",
+      "time_range": {
+        "start": "<mm:ss>",
+        "end": "<mm:ss>",
+        "duration_seconds": <integer>
+      },
+      "process_stage_ref": "<meta process_breakdown stage_id 또는 null>",
+      "operation": "<단위 작업명>",
+      "work_element": "<세부 동작>" | null,
+      "motion_category": "<VA|NVA|NNVA 등>" | null,
+      "method_type": "<예: 수작업, 기계작업, 대기 등>" | null,
+      "resources": {
+        "operators": ["<인력 역할>"],
+        "equipment": ["<장비/공구>"],
+        "materials": ["<주요 자재>"]
+      },
+      "observed_posture": "<작업 자세 또는 움직임 특징>" | null,
+      "description": "<해당 구간에서 관찰된 상세 내용>",
+      "bottleneck_flag": <true|false>,
+      "issues": ["<비효율 또는 리스크 요인>"],
+      "improvement_hint": "<개선 아이디어>" | null,
+      "confidence": "<High|Medium|Low>"
+    }
+  ],
+  "cycle_summary": {
+    "total_segments": <integer>,
+    "total_duration_seconds": <integer>,
+    "value_added_ratio": "<소수 또는 퍼센트 문자열>",
+    "primary_bottlenecks": ["<segment_id>"],
+    "notable_downtimes": ["<segment_id>"],
+    "overall_notes": "<총평 또는 추가 관찰>" | null
+  }
+}
+
+Strict requirements:
+- Cover the full video without gaps or overlaps. Sum of `duration_seconds` must equal {{ duration_seconds }}.
+- Always align `process_stage_ref` with the `stage_id` values from the metadata when applicable; use null only if no suitable stage exists.
+- Keep `operators`, `equipment`, `materials`, `issues`, `primary_bottlenecks`, and `notable_downtimes` as empty arrays when nothing is observed.
+- Merge consecutive intervals that represent the same operation and motion category.
+- `motion_category` should follow VA(가치), NVA(비가치), NNVA(필수 비가치) 등 산업공학 표준 용어를 사용.
+- When uncertainty exists, set `confidence` to "Medium" or "Low" and state the reasons in `description`.
+- Output must be valid JSON with all specified keys present. Do not add comments, markdown fences, or extra explanations.

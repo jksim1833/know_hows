@@ -1,0 +1,6 @@
+# requirements.txt 내용
+google-generativeai
+opencv-python
+mediapipe
+segment-anything
+numpy

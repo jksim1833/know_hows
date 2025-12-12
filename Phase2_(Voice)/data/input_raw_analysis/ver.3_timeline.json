@@ -1,0 +1,985 @@
+{
+  "source_file": "ver.3.mp4",
+  "meta": {
+    "duration_seconds": 131,
+    "duration_label": "02:11",
+    "resolution": null,
+    "codec": null,
+    "file_size": 2091187116,
+    "fps": null,
+    "video_overview": {
+      "title": "반창 부착 및 재단(Half Sole Trimming)",
+      "primary_process": "구두 반창 부착 및 재단",
+      "summary": "숙련된 작업자가 접착제를 사용하여 구두 밑창에 새 반창을 부착하고 망치로 견고히 고정한 후, 가위를 이용해 정밀하게 여분을 재단하는 과정을 보여준다."
+    },
+    "process_breakdown": [
+      {
+        "stage_id": "S1",
+        "stage_name": "반창 정렬 및 초기 부착",
+        "time_span": {
+          "start": "00:00",
+          "end": "00:54"
+        },
+        "objective": "새로운 반창을 기존 구두 밑창에 정확히 정렬하고 접착제를 통해 초기 고정력을 확보한다.",
+        "key_actions": [
+          "새 반창을 구두 앞부분 밑창에 맞춰 정렬",
+          "손으로 강하게 눌러 접착",
+          "망치로 가장자리를 두드려 초기 접착 강화"
+        ],
+        "primary_resources": [
+          "작업자",
+          "구두",
+          "새 반창 (고무)",
+          "접착제 (사전 도포)",
+          "망치"
+        ],
+        "notes": "작업자는 접착제가 약간 말랐을 때 부착하는 것이 좋다고 언급한다."
+      },
+      {
+        "stage_id": "S2",
+        "stage_name": "반창 고정 및 추가 접착",
+        "time_span": {
+          "start": "00:54",
+          "end": "01:54"
+        },
+        "objective": "부착된 반창이 구두 밑창에 빈틈없이 완전히 고정되도록 추가적인 물리적 압력을 가한다.",
+        "key_actions": [
+          "구두를 작업대 위에 다시 위치시키고 고정",
+          "망치로 반창 전체 면을 골고루 두드려 완전 밀착",
+          "손으로 접착 상태 확인"
+        ],
+        "primary_resources": [
+          "작업자",
+          "구두",
+          "망치",
+          "구두 작업대"
+        ],
+        "notes": "작업의 일관성을 위해 한쪽 신발에 작업을 집중하는 모습을 보인다."
+      },
+      {
+        "stage_id": "S3",
+        "stage_name": "반창 여분 재단",
+        "time_span": {
+          "start": "01:54",
+          "end": "02:11"
+        },
+        "objective": "구두 밑창의 형태에 맞춰 부착된 반창의 여분 재료를 정밀하게 잘라내어 깔끔하게 마무리한다.",
+        "key_actions": [
+          "대형 가위를 사용하여 반창의 가장자리 여분 재단",
+          "구두 밑창의 윤곽선을 따라 조심스럽게 절단"
+        ],
+        "primary_resources": [
+          "작업자",
+          "구두",
+          "가위 (대형)"
+        ],
+        "notes": "작업자는 넓은 반창은 칼질이 어렵기 때문에 가위를 사용하는 것이 효율적이라고 설명한다. 영상은 재단이 완료되기 전에 종료된다."
+      }
+    ],
+    "participants": [
+      {
+        "role": "구두 수선공",
+        "count": 1,
+        "visibility": "명확"
+      }
+    ],
+    "environment": {
+      "work_area": "좁고 물건들이 많이 배치된 구두 수선점 또는 작업실의 한 코너",
+      "constraints": [
+        "제한된 작업 공간"
+      ],
+      "ambient_conditions": "실내 조명, 주변 대화 소리 및 작업 도구 소리가 들림"
+    },
+    "observed_events": [
+      {
+        "timestamp": "00:43",
+        "event": "접착제 건조에 대한 설명",
+        "impact": "접착제 특성 이해 및 최적의 접착 시간 관리 중요성 강조"
+      },
+      {
+        "timestamp": "01:54",
+        "event": "재단 도구 선택 이유 설명",
+        "impact": "작업 효율성 및 재료 특성에 따른 도구 선택의 합리성 제시"
+      }
+    ]
+  },
+  "analyses": [
+    {
+      "segment_id": "OP01",
+      "time_range": {
+        "start": "00:00",
+        "end": "00:04",
+        "duration_seconds": 4
+      },
+      "process_stage_ref": "S1",
+      "operation": "반창 정렬",
+      "work_element": "새 반창을 구두 앞부분 밑창에 맞춰 정렬",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "웅크린 자세로 구두와 반창을 양손으로 잡고 위치 조정",
+      "description": "새로운 반창을 구두 밑창에 처음으로 맞추어보는 단계. 위치를 정확히 잡기 위해 신중하게 정렬한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP02",
+      "time_range": {
+        "start": "00:04",
+        "end": "00:09",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S1",
+      "operation": "반창 초기 부착",
+      "work_element": "손으로 강하게 눌러 접착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "구두",
+          "새 반창",
+          "접착제"
+        ]
+      },
+      "observed_posture": "손으로 반창을 누르는 동작",
+      "description": "정렬된 반창을 구두 밑창에 손으로 강하게 눌러 일차적으로 접착한다. 접착제의 초기 고정력을 확보하는 과정.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP03",
+      "time_range": {
+        "start": "00:09",
+        "end": "00:12",
+        "duration_seconds": 3
+      },
+      "process_stage_ref": "S1",
+      "operation": "도구 준비",
+      "work_element": "망치 집기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": []
+      },
+      "observed_posture": "웅크린 자세에서 망치를 집는 동작",
+      "description": "다음 작업을 위해 망치를 집어든다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP04",
+      "time_range": {
+        "start": "00:12",
+        "end": "00:17",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S1",
+      "operation": "반창 고정",
+      "work_element": "망치로 가장자리를 두드려 초기 접착 강화",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "망치로 반창을 두드리는 동작",
+      "description": "망치로 반창의 가장자리를 두드려 초기 접착을 강화하고 기포를 제거한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP05",
+      "time_range": {
+        "start": "00:17",
+        "end": "00:20",
+        "duration_seconds": 3
+      },
+      "process_stage_ref": "S1",
+      "operation": "자세 조정",
+      "work_element": "신발 위치 변경 및 도구 내려놓기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두"
+        ]
+      },
+      "observed_posture": "신발을 재조정하고 망치를 잠시 내려놓음",
+      "description": "반창의 다른 부분을 작업하기 위해 신발의 위치를 변경하고 망치를 잠시 내려놓는 동작이다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP06",
+      "time_range": {
+        "start": "00:20",
+        "end": "00:24",
+        "duration_seconds": 4
+      },
+      "process_stage_ref": "S1",
+      "operation": "반창 초기 부착",
+      "work_element": "손으로 반창 추가 압착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "구두",
+          "새 반창",
+          "접착제"
+        ]
+      },
+      "observed_posture": "손으로 반창을 누르는 동작",
+      "description": "새로운 부분에 대해 손으로 반창을 추가적으로 압착하여 접착력을 높인다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP07",
+      "time_range": {
+        "start": "00:24",
+        "end": "00:25",
+        "duration_seconds": 1
+      },
+      "process_stage_ref": "S1",
+      "operation": "도구 준비",
+      "work_element": "망치 집기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": []
+      },
+      "observed_posture": "망치를 집는 동작",
+      "description": "다른 부분을 두드리기 위해 망치를 다시 집어든다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP08",
+      "time_range": {
+        "start": "00:25",
+        "end": "00:30",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S1",
+      "operation": "반창 고정",
+      "work_element": "망치로 가장자리를 두드려 초기 접착 강화",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "망치로 반창을 두드리는 동작",
+      "description": "망치로 반창의 다른 부분을 두드려 접착력을 더욱 강화한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP09",
+      "time_range": {
+        "start": "00:30",
+        "end": "00:32",
+        "duration_seconds": 2
+      },
+      "process_stage_ref": "S1",
+      "operation": "자세 조정",
+      "work_element": "신발 위치 변경 및 도구 내려놓기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두"
+        ]
+      },
+      "observed_posture": "신발을 재조정하고 망치를 잠시 내려놓음",
+      "description": "다시 신발의 위치를 변경하고 망치를 잠시 내려놓는다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP10",
+      "time_range": {
+        "start": "00:32",
+        "end": "00:36",
+        "duration_seconds": 4
+      },
+      "process_stage_ref": "S1",
+      "operation": "반창 초기 부착",
+      "work_element": "손으로 반창 추가 압착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "구두",
+          "새 반창",
+          "접착제"
+        ]
+      },
+      "observed_posture": "손으로 반창을 누르는 동작",
+      "description": "마지막 남은 부분에 대해 손으로 반창을 압착하여 초기 접착을 완료한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP11",
+      "time_range": {
+        "start": "00:36",
+        "end": "00:41",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S1",
+      "operation": "반창 고정",
+      "work_element": "망치로 가장자리를 두드려 초기 접착 강화",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "망치로 반창을 두드리는 동작",
+      "description": "망치로 마지막 부분을 두드려 초기 접착 과정을 마무리한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP12",
+      "time_range": {
+        "start": "00:41",
+        "end": "00:49",
+        "duration_seconds": 8
+      },
+      "process_stage_ref": "S1",
+      "operation": "품질 확인 및 대화",
+      "work_element": "접착 상태 확인 및 작업 방식 설명",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공",
+          "보조 작업자"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두"
+        ]
+      },
+      "observed_posture": "신발을 들고 접착면을 확인하며 다른 사람과 대화",
+      "description": "부착된 반창의 접착 상태를 확인하고, 접착제가 충분히 마르는 것의 중요성에 대해 설명한다. (메타데이터의 이벤트 00:43)",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP13",
+      "time_range": {
+        "start": "00:49",
+        "end": "00:54",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S1",
+      "operation": "신발 거치",
+      "work_element": "구두 작업대에 신발 고정",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "구두 작업대"
+        ],
+        "materials": [
+          "구두"
+        ]
+      },
+      "observed_posture": "웅크린 자세로 신발을 거치대에 놓는 동작",
+      "description": "반창의 완전 고정과 재단을 위해 구두를 작업대 위에 안정적으로 고정한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP14",
+      "time_range": {
+        "start": "00:54",
+        "end": "00:59",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S2",
+      "operation": "대화 및 설명",
+      "work_element": "새 재료를 보며 작업 방식 설명",
+      "motion_category": "NVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공",
+          "보조 작업자"
+        ],
+        "equipment": [],
+        "materials": [
+          "반창 (예시용)"
+        ]
+      },
+      "observed_posture": "별도의 반창 조각을 들고 다른 사람과 대화",
+      "description": "작업 중 잠시 멈추고 보조 작업자에게 다른 반창 조각을 보여주며 작업 방식에 대해 설명한다. 직접적인 작업 진행에 해당하지 않아 비부가가치 활동으로 분류될 수 있다.",
+      "bottleneck_flag": false,
+      "issues": [
+        "작업 흐름 중단"
+      ],
+      "improvement_hint": "설명 시간을 최소화하거나 작업 전/후에 진행하여 효율성 증대",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP15",
+      "time_range": {
+        "start": "00:59",
+        "end": "01:08",
+        "duration_seconds": 9
+      },
+      "process_stage_ref": "S2",
+      "operation": "반창 고정",
+      "work_element": "손으로 반창 전체 면 밀착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "손으로 반창 전체 면을 강하게 누르는 동작",
+      "description": "거치된 신발의 반창 전체 면을 손으로 골고루 눌러 기존 밑창과의 완전한 밀착을 유도한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP16",
+      "time_range": {
+        "start": "01:08",
+        "end": "01:09",
+        "duration_seconds": 1
+      },
+      "process_stage_ref": "S2",
+      "operation": "도구 준비",
+      "work_element": "망치 집기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": []
+      },
+      "observed_posture": "망치를 집는 동작",
+      "description": "반창의 완전한 고정을 위해 망치를 다시 집어든다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP17",
+      "time_range": {
+        "start": "01:09",
+        "end": "01:14",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S2",
+      "operation": "반창 고정",
+      "work_element": "망치로 반창 전체 면을 두드려 완전 밀착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "망치로 반창 전체를 두드리는 동작",
+      "description": "망치로 반창 전체를 균일하게 두드려 접착력을 극대화하고 빈틈없이 고정한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP18",
+      "time_range": {
+        "start": "01:14",
+        "end": "01:17",
+        "duration_seconds": 3
+      },
+      "process_stage_ref": "S2",
+      "operation": "품질 확인",
+      "work_element": "접착 상태 확인 및 도구 내려놓기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두"
+        ]
+      },
+      "observed_posture": "손으로 접착면을 확인하며 망치를 내려놓음",
+      "description": "반창의 고정 상태를 육안과 촉감으로 확인하고 망치를 내려놓는다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP19",
+      "time_range": {
+        "start": "01:17",
+        "end": "01:20",
+        "duration_seconds": 3
+      },
+      "process_stage_ref": "S2",
+      "operation": "반창 고정",
+      "work_element": "손으로 반창 압착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "손으로 반창을 다시 누르는 동작",
+      "description": "추가적으로 손으로 반창을 눌러 접착력을 더욱 높인다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP20",
+      "time_range": {
+        "start": "01:20",
+        "end": "01:25",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S2",
+      "operation": "반창 고정",
+      "work_element": "망치로 반창 전체 면을 두드려 완전 밀착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "망치로 반창 전체를 두드리는 동작",
+      "description": "망치로 다시 한번 반창 전체를 두드려 최종적으로 고정한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP21",
+      "time_range": {
+        "start": "01:25",
+        "end": "01:27",
+        "duration_seconds": 2
+      },
+      "process_stage_ref": "S2",
+      "operation": "도구 준비",
+      "work_element": "망치 내려놓기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": []
+      },
+      "observed_posture": "망치를 내려놓는 동작",
+      "description": "망치 작업을 마친 후 도구를 내려놓는다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP22",
+      "time_range": {
+        "start": "01:27",
+        "end": "01:31",
+        "duration_seconds": 4
+      },
+      "process_stage_ref": "S2",
+      "operation": "대화 및 설명",
+      "work_element": "작업 방식 관련 대화",
+      "motion_category": "NVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공",
+          "보조 작업자"
+        ],
+        "equipment": [],
+        "materials": []
+      },
+      "observed_posture": "신발을 들고 다른 사람과 대화",
+      "description": "작업 중 다시 한번 보조 작업자와 대화한다. 작업의 흐름을 잠시 중단시키는 비부가가치 활동이다.",
+      "bottleneck_flag": false,
+      "issues": [
+        "작업 흐름 중단"
+      ],
+      "improvement_hint": "대화 시간을 최소화하거나 필요한 정보만 간결하게 전달",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP23",
+      "time_range": {
+        "start": "01:31",
+        "end": "01:36",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S2",
+      "operation": "도구 준비",
+      "work_element": "망치 집기 (대화 중)",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": []
+      },
+      "observed_posture": "대화하면서 망치를 집는 동작",
+      "description": "대화가 이어지는 동안 망치를 집어든다. 작업의 연속성을 저해할 수 있으나 도구 준비 자체는 필수 비가치 활동이다.",
+      "bottleneck_flag": false,
+      "issues": [
+        "작업 흐름 비효율"
+      ],
+      "improvement_hint": "대화와 도구 준비를 분리하거나 효율적인 동선 확보",
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP24",
+      "time_range": {
+        "start": "01:36",
+        "end": "01:41",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S2",
+      "operation": "반창 고정",
+      "work_element": "망치로 반창 전체 면을 두드려 완전 밀착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "망치로 반창 전체를 두드리는 동작",
+      "description": "반창의 고정력을 최종적으로 확인하고 망치로 다시 두드린다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP25",
+      "time_range": {
+        "start": "01:41",
+        "end": "01:45",
+        "duration_seconds": 4
+      },
+      "process_stage_ref": "S2",
+      "operation": "품질 확인",
+      "work_element": "접착 상태 확인 및 도구 내려놓기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두"
+        ]
+      },
+      "observed_posture": "손으로 접착면을 확인하며 망치를 내려놓음",
+      "description": "반창의 고정 상태를 최종적으로 확인하고 망치를 내려놓는다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP26",
+      "time_range": {
+        "start": "01:45",
+        "end": "01:49",
+        "duration_seconds": 4
+      },
+      "process_stage_ref": "S2",
+      "operation": "반창 고정",
+      "work_element": "망치로 반창 전체 면을 두드려 완전 밀착",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "망치로 반창 전체를 두드리는 동작",
+      "description": "마지막으로 망치로 두드려 완전한 밀착을 보장한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP27",
+      "time_range": {
+        "start": "01:49",
+        "end": "01:54",
+        "duration_seconds": 5
+      },
+      "process_stage_ref": "S2",
+      "operation": "품질 확인",
+      "work_element": "접착 상태 확인 및 도구 내려놓기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "망치"
+        ],
+        "materials": [
+          "구두"
+        ]
+      },
+      "observed_posture": "손으로 접착면을 확인하며 망치를 내려놓음",
+      "description": "반창 고정 작업의 최종 품질을 확인하고 도구를 정리한다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP28",
+      "time_range": {
+        "start": "01:54",
+        "end": "01:56",
+        "duration_seconds": 2
+      },
+      "process_stage_ref": "S3",
+      "operation": "도구 준비",
+      "work_element": "대형 가위 집기",
+      "motion_category": "NNVA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "가위 (대형)"
+        ],
+        "materials": []
+      },
+      "observed_posture": "작업대에서 가위를 집는 동작",
+      "description": "재단 작업을 위해 대형 가위를 집어든다. (메타데이터의 이벤트 01:54 설명 포함)",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    },
+    {
+      "segment_id": "OP29",
+      "time_range": {
+        "start": "01:56",
+        "end": "02:11",
+        "duration_seconds": 15
+      },
+      "process_stage_ref": "S3",
+      "operation": "반창 재단",
+      "work_element": "가위로 반창의 가장자리 여분 재단",
+      "motion_category": "VA",
+      "method_type": "수작업",
+      "resources": {
+        "operators": [
+          "구두 수선공"
+        ],
+        "equipment": [
+          "가위 (대형)"
+        ],
+        "materials": [
+          "구두",
+          "새 반창"
+        ]
+      },
+      "observed_posture": "가위를 이용해 반창 여분을 자르는 동작",
+      "description": "부착된 반창의 불필요한 여분을 구두 밑창의 형태에 맞춰 가위로 정밀하게 잘라낸다. 영상은 재단이 완료되기 전에 종료된다.",
+      "bottleneck_flag": false,
+      "issues": [],
+      "improvement_hint": null,
+      "confidence": "High"
+    }
+  ],
+  "cycle_summary": {
+    "total_segments": 29,
+    "total_duration_seconds": 131,
+    "value_added_ratio": "56.49%",
+    "primary_bottlenecks": [],
+    "notable_downtimes": [
+      "OP14",
+      "OP22"
+    ],
+    "overall_notes": "구두 반창 부착 및 재단 과정은 대부분 수작업으로 이루어지며, 작업자의 숙련도에 따라 효율이 크게 달라질 것으로 예상된다. 대화나 설명으로 인해 작업 흐름이 잠시 중단되는 구간(OP14, OP22)이 관찰되었으나, 교육 목적으로도 이해할 수 있다. 접착제 건조와 망치질을 반복하여 견고한 부착을 확보하는 과정이 전체 작업 시간의 상당 부분을 차지한다. 불필요한 움직임이나 대기 시간은 적절히 관리되고 있는 것으로 보이나, 비가치 활동 시간을 더욱 줄일 가능성은 존재한다."
+  }
+}
